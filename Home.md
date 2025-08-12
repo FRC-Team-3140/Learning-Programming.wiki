@@ -1,1 +1,1 @@
-Hello to new programmers, old programmers, and middle-aged programmers. This repo contains the roadmap for new programming rookies, resources for non-programmers to make bot go, and more advanced refrences and style guides for the veteran programmers. 
+Hello to new programmers, old programmers, and middle-aged programmers. This repo contains the roadmap for new programming rookies, resources for non-programmers to make bot go, and more advanced references and style guides for the veteran programmers. 
